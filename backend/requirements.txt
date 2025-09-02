@@ -1,0 +1,12 @@
+fastapi>=0.100.0
+uvicorn[standard]>=0.23.0
+sqlalchemy>=2.0.0
+pydantic>=2.0.0
+python-multipart>=0.0.6
+python-dateutil>=2.8.0
+# For future AI/RAG integration (install when needed)
+# openai>=1.0.0
+# langchain>=0.0.300
+# For future MongoDB support (install when needed)
+# pymongo>=4.0.0
+# motor>=3.0.0
